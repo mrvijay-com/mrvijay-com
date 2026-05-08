@@ -11,7 +11,7 @@ Before that, I was an AI Product Owner at SAP and founded a startup that failed 
 **What I do:**
 - Co-Founder & CTO at Silver Oak Health
 - Angel Investor (Enterprise Tech, Consumer, Future of Work)
-- TEDx Speaker — "Not Every Problem Needs a Solution"
+- TEDx Speaker - "Not Every Problem Needs a Solution"
 - IIM Bangalore alumnus
 
 **Find me:**
