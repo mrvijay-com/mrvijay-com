@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi, I'm Vijay.
 
-<!--
-**mrvijay-com/mrvijay-com** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build things.
 
-Here are some ideas to get you started:
+Over the last decade, I co-founded and scaled Silver Oak Health into India's largest B2B mental health platform. 600+ enterprise clients. 4.5 million employees. 14+ Indian languages.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Before that, I was an AI Product Owner at SAP and founded a startup that failed spectacularly (and taught me everything).
+
+---
+
+**What I do:**
+- Co-Founder & CTO at Silver Oak Health
+- Angel Investor (Enterprise Tech, Consumer, Future of Work)
+- TEDx Speaker — "Not Every Problem Needs a Solution"
+- IIM Bangalore alumnus
+
+**Find me:**
+- Website: [mrvijay.com](https://mrvijay.com)
+- Blog: [mrvijay.com/blog](https://mrvijay.com/blog)
+- Speaking: [mrvijay.com/talks](https://mrvijay.com/talks)
+- About: [mrvijay.com/about](https://mrvijay.com/about)
+- LinkedIn: [@mrvijaysharma](https://linkedin.com/in/mrvijaysharma)
+
+Originally from Pilani, Rajasthan. Based in Bangalore. Big fan of Urdu poetry and Zen philosophy.
